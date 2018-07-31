@@ -1,0 +1,2 @@
+Welcome to the youZanSpider wiki!
+At present has achieved the target site data fetching, including data records in the database of automatic storage, thanks for brother zhao to provide project ideas, has already made a PHP himself to the program part of the front desk, his amazing cow force of technology, this project is my first python program, I would have taken the time to perfect it, give it more and more powerful
